@@ -1,12 +1,8 @@
-- 👋 Hi, I’m afsalrahman
-- 👀 I’m interested in Software Development
-- 🌱 I’m currently learning Java 
-- 💞️ I’m looking to collaborate on Java platform
-- 📫 Reach me linkedin.com/in/afsalcprahman
-- 😄 Pronouns: Java Junior
-- ⚡ Fun fact: ...
+## Hi, I'm Afsal Rahman 👋
 
-<!---
-afsalcprahman/afsalcprahman is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+🔧 Software Developer specialising in **Frappe Framework & ERPNext**
+🐍 Working with **Python, MariaDB, and REST APIs** to build custom ERP solutions
+🏢 Currently at **LABOFWEB Technologies**, Kozhikode
+🎓 CS Graduate from University of Calicut
+
+📫 Connect with me on [LinkedIn](https://linkedin.com/in/afsalcprahman)
