@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Afsal Rahman, Frappe and ERPNext developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#041816"/>
+      <stop offset="0.55" stop-color="#07332f"/>
+      <stop offset="1" stop-color="#0b0f14"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f6c453"/>
+      <stop offset="0.55" stop-color="#ffe3a3"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff3c4" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#f6c453" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f6c453" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .name{font:800 58px Inter,Arial,sans-serif;letter-spacing:2px;fill:#fff}
+      .role{font:600 25px Inter,Arial,sans-serif;letter-spacing:4px;fill:#f6c453}
+      .small{font:500 19px ui-monospace,Menlo,Consolas,monospace;fill:#b9f6ea}
+      .node{font:700 16px ui-monospace,Menlo,Consolas,monospace;fill:#eafffa;text-anchor:middle}
+      .path{fill:none;stroke:url(#gold);stroke-width:4;stroke-linecap:round;stroke-dasharray:10 12;animation:dash 2.8s linear infinite}
+      .pulse{animation:pulse 2.6s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+      .float{animation:float 5s ease-in-out infinite}
+      @keyframes dash{to{stroke-dashoffset:-44}}
+      @keyframes pulse{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.18);opacity:1}}
+      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <circle cx="1015" cy="82" r="130" fill="url(#sun)"/>
+  <g opacity="0.16" stroke="#2dd4bf">
+    <path d="M0 300 C220 240 340 330 560 275 S940 205 1200 285" fill="none" stroke-width="2"/>
+    <path d="M0 330 C260 275 430 350 660 300 S980 240 1200 320" fill="none" stroke-width="2"/>
+  </g>
+  <g fill="#ffffff" opacity="0.75">
+    <circle cx="90" cy="58" r="2"/><circle cx="250" cy="38" r="1.6"/><circle cx="690" cy="52" r="2"/>
+    <circle cx="835" cy="35" r="1.5"/><circle cx="1120" cy="210" r="2"/><circle cx="560" cy="82" r="1.4"/>
+  </g>
+
+  <text x="64" y="92" class="small">$ bench --site afsal.rahman start</text>
+  <text x="62" y="158" class="name">AFSAL RAHMAN</text>
+  <text x="65" y="198" class="role">FRAPPE × ERPNEXT DEVELOPER</text>
+  <text x="65" y="232" class="small">Custom ERP · API Integration · Workflow Automation</text>
+  <text x="65" y="262" class="small" opacity="0.82">Kozhikode, Kerala → building business systems that move.</text>
+
+  <!-- ERP workflow path -->
+  <path class="path" d="M650 292 C735 230 790 318 865 258 S1010 190 1115 238"/>
+  <g filter="url(#glow)">
+    <circle cx="650" cy="292" r="13" fill="#0f766e" stroke="#5eead4" stroke-width="3"/>
+    <circle cx="790" cy="292" r="13" fill="#0f766e" stroke="#5eead4" stroke-width="3"/>
+    <circle cx="940" cy="232" r="13" fill="#0f766e" stroke="#5eead4" stroke-width="3"/>
+    <circle class="pulse" cx="1115" cy="238" r="17" fill="#f6c453" stroke="#fff3c4" stroke-width="3"/>
+  </g>
+  <text x="650" y="330" class="node">DocType</text>
+  <text x="790" y="330" class="node">Workflow</text>
+  <text x="940" y="272" class="node">API</text>
+  <text x="1115" y="282" class="node">Automation</text>
+
+  <g class="float" filter="url(#glow)">
+    <path d="M1048 112c-16-24-58-8-48 20 7 20 32 30 48 46 16-16 41-26 48-46 10-28-32-44-48-20z" fill="#fb7185" opacity="0.92"/>
+  </g>
+  <text x="1048" y="205" text-anchor="middle" class="small" fill="#ffe3a3">walk on</text>
+</svg>
